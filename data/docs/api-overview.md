@@ -1,13 +1,13 @@
-# FastAPI RAG API
+﻿# FastAPI RAG API
 
 This service exposes REST endpoints for document ingestion, vector retrieval, and grounded chat.
 
 ## Endpoints
 
-- `GET /health` — health check
-- `POST /api/ingest` — embed all markdown in `data/docs/`
-- `GET /api/retrieve?q=...` — retrieve context only
-- `POST /api/chat` — RAG chat with answer + context
+- `GET /health` - health check
+- `POST /api/ingest` - embed all markdown in `data/docs/`
+- `GET /api/retrieve?q=...` - retrieve context only
+- `POST /api/chat` - RAG chat with answer + context
 
 ## Quick start
 
